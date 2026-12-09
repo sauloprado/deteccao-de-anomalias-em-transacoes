@@ -1,0 +1,5 @@
+# A base (creditcard.csv) é lida pelo link e não vai para o repositório (> 100 MB)
+*.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
